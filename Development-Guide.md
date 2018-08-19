@@ -12,7 +12,7 @@
 ex) [1-1] initial setting
 
 ### 3. 등록한 이슈에 부여된 해시태그 번호를 Projects 하위 해당 프로젝트의 칸반보드에 기록합니다. (트렐로와 비슷)
-ex) [1-1] initial setting - #1
+ex) #1 initial setting
 
 #1 작업명
 
@@ -20,3 +20,8 @@ ex) [1-1] initial setting - #1
 [1-1] add additional settings
 
 ## 커밋 로그(Summary)는 간단하게, description에 세부 내용 기록
+
+## Reference
+https://github.com/now-examples/nextgram
+
+https://nextjs.org/docs
