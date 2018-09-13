@@ -25,3 +25,9 @@ ex) #1 initial setting
 https://github.com/now-examples/nextgram
 
 https://nextjs.org/docs
+***
+## 서버 환경
+#### Ubuntu 16.04
+#### nginx
+#### node v 8 (installed by [nvm](https://github.com/creationix/nvm))
+#### next.js
